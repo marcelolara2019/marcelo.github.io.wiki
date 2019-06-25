@@ -89,7 +89,7 @@ tr:nth-child(even) {
 </p>
 <h1 style="background-color:Chartreuse;">Hobbies</h1>
 <p style="background-color:White;"><font color="Black"><br>En mis tiempos libres me gusta ----, <br><br><br>
-<a href="https://www.wattpad.com/user/Tsukimaru18"><font color="Orange">wattpad</font></a>
+
 <br><br>-  
 <a href=""><font color="Red">Ti</font><font color="Orange">n</font><font color="Green">k</font><font color="LightGreen">e</font><font color="Yellow">r</font><font color="Blue">c</font><font color="LightBlue">a</font><font color="Purple">d</font></a>
 <br><br>-  
